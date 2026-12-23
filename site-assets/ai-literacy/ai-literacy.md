@@ -1,16 +1,16 @@
 ---
-title: "AI literacy: what it means for business and how to build it"
+title: "AI Literacy: An Overview"
 path: /ai-literacy
 order: 2
 description: "AI literacy means understanding AI, using it on real work, checking the output and owning the result. See the five skills and how to build each one."
 eyebrow: Quick Read
-heroImage: /images/ai-literacy/social.png
+heroImage: /images/ai-literacy/social-v2.png
 heroImageWidth: 1200
 heroImageHeight: 630
-heroImageAlt: "AI literacy for business: what it is and how to build it."
+heroImageAlt: "AI Literacy: An Overview."
 ---
 
-# AI literacy for business: what it is and how to build it
+# AI Literacy: An Overview
 
 AI literacy now goes past writing a good prompt. Here are the five skills people need at work, including the one agents added: knowing what to hand over.
 
@@ -22,7 +22,7 @@ By Daryl Pereira · Last updated December 23, 2026 · 10 min read
 
 AI literacy used to mean writing a decent prompt and spotting a bad answer. That still matters. But AI has started doing whole jobs, and a definition that stops at the prompt box leaves out the part most likely to cost you money.
 
-## What does AI literacy mean in business?
+## What Does AI Literacy Mean in Business?
 
 AI literacy in business means you can decide where AI fits in your work, get something useful out of it, catch what it gets wrong and answer for the result. It's a working skill, that’s continuing to evolve with AI systems. But just as driving lessons teach us how to get the most out of a car, knowing some basics of AI can go a long way to getting more value from these systems.
 
@@ -32,7 +32,7 @@ We'd keep all of that and add one thing. The framework treats managing AI system
 
 **AI literacy isn't knowing how AI works. It's knowing when to trust it, when to check it and when to keep it away from the job.**
 
-## Why do employers rank AI literacy first?
+## Why Do Employers Rank AI Literacy First?
 
 Because the tools arrived faster than the skills. In the World Economic Forum's latest employer survey, 53% named AI literacy as a core skill, more than any other, and 82% expect it to matter more by 2032. A third say it's hard to hire for ([World Economic Forum, December 2026](https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook)).
 
@@ -42,7 +42,7 @@ There's a catch, and it's a useful one. When Gallup asked US employers what they
 
 The two surveys asked different people different questions, so they don't cancel out. Read together, they say something sensible: AI literacy is worth most on top of good judgment. A person who can't tell a strong argument from a weak one won't be saved by a better prompt.
 
-## What are the five skills of AI literacy?
+## What Are the Five Skills of AI Literacy?
 
 The five skills are understand, use, check, delegate and lead. The first three cover working with AI yourself. The fourth covers handing work to an agent. The fifth covers doing it responsibly with other people involved.
 
@@ -79,7 +79,7 @@ Delegating means giving an agent a whole job: a goal, the tools it can use, the 
 
 Someone has to decide which data stays out of AI tools, which decisions stay with people and who answers when something goes wrong. You don't need a manager's title to do this. You need to be able to explain your rules to a colleague. [AI and jobs](/ai-and-jobs) looks at how roles are changing, and the [forward deployed engineer](/forward-deployed-engineer) page covers one job built around these skills.
 
-## What is an example of AI literacy at work?
+## What Is an Example of AI Literacy at Work?
 
 Say you're meeting a possible supplier on Thursday and you want a one-page brief on the company. Here's the same job at all five skills.
 
@@ -91,7 +91,7 @@ Say you're meeting a possible supplier on Thursday and you want a one-page brief
 | **Delegate** | Sets up an agent to build the same brief before every supplier meeting, with no permission to contact anyone |
 | **Lead** | Tells the team what the briefs are for, and that a person still makes the call on the supplier |
 
-## What is the difference between AI literacy and AI fluency?
+## What Is the Difference Between AI Literacy and AI Fluency?
 
 AI literacy is the baseline: you can use AI safely and judge what it gives you. AI fluency usually means the next level, where working with AI is second nature and you can adapt it to new problems. There's no agreed border. The Department of Labor notes that some people use the two terms for different levels and others use them for the same thing.
 
@@ -106,7 +106,7 @@ You'll also meet a specific framework by that name. The AI Fluency Framework, cr
 
 If a job ad asks for either one, ask what they want you to do with AI. The answer will tell you more than the label.
 
-## How do AI agents change AI literacy?
+## How Do AI Agents Change AI Literacy?
 
 Agents move your job from checking answers to supervising actions. A chatbot's mistake sits on your screen until you use it. An agent's mistake may already have been emailed to a customer.
 
@@ -126,7 +126,7 @@ Approving every step isn't the answer either. Brian Smith of research firm GBK s
 
 What doesn't move is accountability. You can delegate the task. You can't delegate the blame.
 
-## How do you build AI literacy without coding?
+## How Do You Build AI Literacy Without Coding?
 
 Build it on real work, one skill at a time, starting with a task you already do every week. Coursera's estimate in the World Economic Forum report is about 7 hours to reach a beginner level and 20 hours to reach an advanced one ([World Economic Forum, December 2026](https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook)). That's a few weeks of lunch breaks.
 
@@ -138,7 +138,7 @@ Build it on real work, one skill at a time, starting with a task you already do 
 
 If you run a team, the same steps work as a group exercise. Everyone brings one task, and you compare checklists at the end.
 
-## Common mistakes
+## Common Mistakes
 
 - **Treating it as a prompt course.** Prompts are one part of one skill. Tools change, and judgment carries over.
 - **Trusting the tidy version.** A well-formatted report can still be wrong. Check the facts before you admire the layout.
@@ -190,4 +190,4 @@ It asks companies that provide or use AI systems to take measures that support t
 - AARP and Urban Institute, [Guiding AI Forward](https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/guiding-ai-forward-the-critical-role-of-older-workers/), 28 July 2026
 - Council of the EU, [text amending the EU AI Act (PE-30-2026-REV-1)](https://data.consilium.europa.eu/doc/document/PE-30-2026-REV-1/en/pdf), 2026
 
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "AI literacy for business: what it is and how to build it", "description": "AI literacy means understanding AI, using it on real work, checking the output and owning the result. See the five skills and how to build each one.", "image": ["https://agenticbusinessschooled.com/images/ai-literacy/hero.png"], "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Daryl Pereira"}, "publisher": {"@type": "Organization", "name": "Agentic Business Schooled", "url": "https://agenticbusinessschooled.com/"}, "mainEntityOfPage": "https://agenticbusinessschooled.com/ai-literacy"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://agenticbusinessschooled.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://agenticbusinessschooled.com/resources"}, {"@type": "ListItem", "position": 3, "name": "AI literacy for business: what it is and how to build it", "item": "https://agenticbusinessschooled.com/ai-literacy"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is AI literacy a skill?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, though it's really a set of skills. You can learn it, practise it and show it, and you don't need a technical background. We split it into five: understand, use, check, delegate and lead."}}, {"@type": "Question", "name": "What are the four domains of AI literacy?", "acceptedAnswer": {"@type": "Answer", "text": "They are engaging with AI, creating with AI, managing AI and shaping AI. They come from the AILit Framework by the European Commission and the OECD, finished in June 2026 and written for primary and secondary schools (AILit Framework). Other frameworks slice it differently. The US Department of Labor uses five areas for the workplace."}}, {"@type": "Question", "name": "What is needed for AI literacy?", "acceptedAnswer": {"@type": "Answer", "text": "You need a real task, access to an AI tool, enough knowledge of the subject to spot a wrong answer and the habit of checking. Critical thinking matters more than technical skill. Coding is optional."}}, {"@type": "Question", "name": "Is 40 too old to learn AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. Experience helps, because you can only catch a bad answer if you know what a good one looks like. Research for AARP by the Urban Institute found that older workers bring skills AI use depends on, including critical thinking, judgment and ethical oversight (AARP, July 2026)."}}, {"@type": "Question", "name": "Does the EU AI Act require AI literacy?", "acceptedAnswer": {"@type": "Answer", "text": "It asks companies that provide or use AI systems to take measures that support their staff's AI literacy. Since the July 2026 amendment, it also says they don't have to guarantee any specific level for any individual (Council of the EU, 2026). This is general information, so check with a lawyer about your own case."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "AI Literacy: An Overview", "description": "AI literacy means understanding AI, using it on real work, checking the output and owning the result. See the five skills and how to build each one.", "image": ["https://agenticbusinessschooled.com/images/ai-literacy/hero.png"], "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Daryl Pereira"}, "publisher": {"@type": "Organization", "name": "Agentic Business Schooled", "url": "https://agenticbusinessschooled.com/"}, "mainEntityOfPage": "https://agenticbusinessschooled.com/ai-literacy"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://agenticbusinessschooled.com/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://agenticbusinessschooled.com/resources"}, {"@type": "ListItem", "position": 3, "name": "AI Literacy: An Overview", "item": "https://agenticbusinessschooled.com/ai-literacy"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is AI literacy a skill?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, though it's really a set of skills. You can learn it, practise it and show it, and you don't need a technical background. We split it into five: understand, use, check, delegate and lead."}}, {"@type": "Question", "name": "What are the four domains of AI literacy?", "acceptedAnswer": {"@type": "Answer", "text": "They are engaging with AI, creating with AI, managing AI and shaping AI. They come from the AILit Framework by the European Commission and the OECD, finished in June 2026 and written for primary and secondary schools (AILit Framework). Other frameworks slice it differently. The US Department of Labor uses five areas for the workplace."}}, {"@type": "Question", "name": "What is needed for AI literacy?", "acceptedAnswer": {"@type": "Answer", "text": "You need a real task, access to an AI tool, enough knowledge of the subject to spot a wrong answer and the habit of checking. Critical thinking matters more than technical skill. Coding is optional."}}, {"@type": "Question", "name": "Is 40 too old to learn AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. Experience helps, because you can only catch a bad answer if you know what a good one looks like. Research for AARP by the Urban Institute found that older workers bring skills AI use depends on, including critical thinking, judgment and ethical oversight (AARP, July 2026)."}}, {"@type": "Question", "name": "Does the EU AI Act require AI literacy?", "acceptedAnswer": {"@type": "Answer", "text": "It asks companies that provide or use AI systems to take measures that support their staff's AI literacy. Since the July 2026 amendment, it also says they don't have to guarantee any specific level for any individual (Council of the EU, 2026). This is general information, so check with a lawyer about your own case."}}]}]</script>
