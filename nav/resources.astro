@@ -1,0 +1,796 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PodcastModule from '../components/PodcastModule.astro';
+
+interface GuideCard {
+  title: string;
+  path: string;
+  icon: string;
+  description: string;
+}
+
+interface GuideSection {
+  id: string;
+  title: string;
+  intro: string;
+  compact?: boolean;
+  cards: GuideCard[];
+}
+
+const sections: GuideSection[] = [
+  {
+    id: "start",
+    title: "Start Here",
+    intro: "One guide to read before the rest.",
+    cards: [
+      {
+        title: "AI Literacy: An Overview",
+        path: "/ai-literacy",
+        icon: "ai-literacy",
+        description: "What AI literacy means in business, the five skills behind it and how to build each one without coding.",
+      },
+    ],
+  },
+  {
+    id: "background",
+    title: "Background on Agentic AI",
+    intro: "Know what AI is, what it can't do and what an agent is.",
+    cards: [
+      {
+        title: "Why Agentic AI",
+        path: "/curriculum",
+        icon: "why-agentic-ai",
+        description: "What agentic AI is, and why it matters for business.",
+      },
+      {
+        title: "The Agentic Economy",
+        path: "/agentic-economy",
+        icon: "agentic-economy",
+        description: "How the agentic economy works as a market, from interfaces to orchestration and outcomes.",
+      },
+    ],
+  },
+  {
+    id: "day-to-day",
+    title: "Using AI Day to Day",
+    intro: "Pick the right tasks and give clear instructions.",
+    cards: [
+      {
+        title: "Build a Mind Map in Replit",
+        path: "/mind-map-in-replit",
+        icon: "replit-start",
+        description: "Plan your topics in a mind map, then build a mobile-friendly app with copy-paste prompts.",
+      },
+    ],
+  },
+  {
+    id: "checking",
+    title: "Checking AI's Work",
+    intro: "Catch mistakes before they cost you.",
+    cards: [
+      {
+        title: "Check It Before You Use It",
+        path: "/ai-literacy#3-check",
+        icon: "ai-check",
+        description: "The checking skill from the AI literacy overview: what to look at first, and why a polished answer still needs a second look.",
+      },
+    ],
+  },
+  {
+    id: "agents",
+    title: "Building AI Agents",
+    intro: "Hand a job to an agent and supervise it.",
+    cards: [
+      {
+        title: "The WHAT Framework",
+        path: "/what-framework",
+        icon: "what-framework",
+        description: "Why AI pays off when workflows, humans, agents and tools work as one system.",
+      },
+      {
+        title: "Build a Job Interview AI Agent",
+        path: "/job-interview-ai-agent",
+        icon: "interview-agent",
+        description: "Turn a role profile into an agent that asks role-specific interview questions.",
+      },
+      {
+        title: "Building a Short AI-Animated Episode",
+        path: "/building-ai-animated-episode",
+        icon: "animated-episode",
+        description: "Four agents take a story brief through to stills, clips, voice-over and final assembly.",
+      },
+      {
+        title: "An AI Yoga Coach That Grades Your Pose",
+        path: "/pose-coach-blocks-agent",
+        icon: "yoga-coach",
+        description: "Upload a photo of a pose and get a report card with a score, corrections and tips.",
+      },
+    ],
+  },
+  {
+    id: "workflows",
+    title: "Workflows Explained",
+    intro: "Connect agents into a process that gets work done.",
+    cards: [
+      {
+        title: "Building Marketing Workflows",
+        path: "/building-marketing-workflows",
+        icon: "marketing-workflows",
+        description: "How marketing teams map repeatable work and choose what to automate.",
+      },
+      {
+        title: "Multi-Agent Systems",
+        path: "/multi-agent-systems",
+        icon: "multi-agent",
+        description: "How specialist agents work together through clear roles, handoffs, checks and oversight.",
+      },
+      {
+        title: "The Orchestrator Agent",
+        path: "/fsos-interview-prep-orchestrator",
+        icon: "orchestrator",
+        description: "One agent delegates research to three specialists, then writes the interview prep report.",
+      },
+    ],
+  },
+  {
+    id: "impact",
+    title: "Business Impact",
+    intro: "Guide your team and see where your career fits.",
+    cards: [
+      {
+        title: "Agentic AI and Jobs",
+        path: "/ai-and-jobs",
+        icon: "agentic-jobs",
+        description: "How agentic AI reshapes work, from doing tasks to supervising workflows.",
+      },
+      {
+        title: "The Forward Deployed Engineer",
+        path: "/forward-deployed-engineer",
+        icon: "forward-deployed-engineer",
+        description: "Why this is becoming a defining role of enterprise AI.",
+      },
+    ],
+  },
+  {
+    id: "more-builds",
+    title: "More Builds and How-Tos",
+    intro: "Step-by-step projects, once you know which job you want to hand over.",
+    compact: true,
+    cards: [
+      {
+        title: "Getting Started with Replit",
+        path: "/replit-getting-started",
+        icon: "replit-start",
+        description: "A non-coder's guide to prompting, building and shipping with Replit.",
+      },
+      {
+        title: "Build Your First Agent with Cursor",
+        path: "/quick-start-cursor",
+        icon: "cursor-build",
+        description: "Create an agent, test it on your computer, then put it online.",
+      },
+      {
+        title: "An Agent To Test Your Business Idea",
+        path: "/app-demand-validator",
+        icon: "demand-validation",
+        description: "Research search demand, competing apps and public conversations around an idea.",
+      },
+      {
+        title: "Build a Company Profile Research Agent",
+        path: "/company-profile-research-agent",
+        icon: "company-profile",
+        description: "Give it a company name and get a sourced profile before a meeting.",
+      },
+      {
+        title: "Turn a LinkedIn Profile Into a Short Business Brief",
+        path: "/linkedin-person-report-agent",
+        icon: "person-brief",
+        description: "Get a short person report before a sales call or networking meeting.",
+      },
+      {
+        title: "Turn a Company Name Into a LinkedIn Activity Report",
+        path: "/linkedin-company-report-agent",
+        icon: "company-activity",
+        description: "See a company's recent themes, notable posts and follow-up angles.",
+      },
+      {
+        title: "Build a LinkedIn Topic Ideas Agent",
+        path: "/linkedin-topic-content-ideas-agent",
+        icon: "topic-ideas",
+        description: "Research how a topic is discussed, then turn it into content ideas.",
+      },
+      {
+        title: "Build a LinkedIn Tone Analyzer Agent",
+        path: "/linkedin-tone-guide-agent",
+        icon: "tone-guide",
+        description: "Turn a public profile into a tone-of-voice guide a writer can use.",
+      },
+      {
+        title: "Test Image Creation with Different AI Models",
+        path: "/dual-engine-image-agent",
+        icon: "image-models",
+        description: "Run one creative brief through two image engines and compare the results.",
+      },
+      {
+        title: "Connecting Blocks Agents to Replit",
+        path: "/connecting-blocks-agents-to-replit",
+        icon: "blocks-replit",
+        description: "Build a Replit front end for an agent that already runs on Blocks.",
+      },
+      {
+        title: "Connecting AI Agents and the Power of Blocks",
+        path: "/connecting-ai-agents-blocks",
+        icon: "blocks-network",
+        description: "Why focused agents that pass work to one another are the next step.",
+      },
+      {
+        title: "Pulling LinkedIn-Active Company Profiles with Apify",
+        path: "/linkedin-company-profiles",
+        icon: "linkedin-apify",
+        description: "Find who at a company is posting, and turn it into a usable list.",
+      },
+    ],
+  },
+];
+
+const startingPoints = [
+  { who: "I'm new to AI", path: "/ai-literacy", label: "Read AI Literacy: An Overview", then: "then ", next: "Why Agentic AI", nextPath: "/curriculum" },
+  { who: "I want to build something", path: "/quick-start", label: "Build your first AI agent", then: "then pick a project from ", next: "Building AI Agents", nextPath: "#agents" },
+  { who: "I run a team or a business", path: "/what-framework", label: "Read the WHAT framework", then: "then ", next: "Building Marketing Workflows", nextPath: "/building-marketing-workflows" },
+  { who: "I want to see where my career fits", path: "/ai-and-jobs", label: "Read Agentic AI and Jobs", then: "then ", next: "The Forward Deployed Engineer", nextPath: "/forward-deployed-engineer" },
+];
+
+const questions = [
+  {
+    question: "Where should I start if I'm new to AI?",
+    answer: "Start with AI Literacy: An Overview. It explains the five skills in plain language and gives you a first exercise using a task you already do. Then read Why Agentic AI to see how agents differ from the chat tools you may have tried. After that, build something small.",
+  },
+  {
+    question: "Do I need to know how to code?",
+    answer: "No. The guides are written for business readers, and Build your first AI agent doesn't ask you to write any code. Some builds use tools such as Replit or Cursor, where you describe what you want in plain English and test the result. Those take more patience, but not a computer science degree.",
+  },
+  {
+    question: "What's the difference between AI Literacy and the Directory?",
+    answer: "AI Literacy teaches you how to work with AI: guides, explanations and builds. The Directory helps you choose a tool, with a page on what each one does and where it fits in a workflow. If you know the job but not the tool, go to the Directory.",
+  },
+  {
+    question: "Can I use these guides with a team or a class?",
+    answer: "Yes. Ask everyone to read AI Literacy: An Overview and bring one task they repeat every week. Compare what each person would hand to AI and what they would check. If you want a longer session where teams build something, look at the Hackathons page.",
+  },
+  {
+    question: "Should I learn AI basics before I build an agent?",
+    answer: "Learn enough to spot a wrong answer, then build. You need to know that AI can sound sure and still be wrong, and you need a task you understand well. The rest makes more sense once you've watched an agent do a real job.",
+  },
+];
+
+const pageTitle = 'Build Your AI Literacy';
+const description =
+  "For business people who don't code: plain guides and hands-on builds for using AI, checking its work and putting agents to work, sorted by what you need.";
+const updated = 'December 2026';
+
+const siteBase = Astro.site ?? Astro.url;
+const absolute = (path: string) => new URL(path, siteBase).href;
+
+// Cards that point to a heading on another page are not counted as separate guides.
+const guides = sections.flatMap((section) => section.cards).filter((card) => !card.path.includes('#'));
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: pageTitle,
+    description,
+    url: absolute('/resources'),
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: guides.map((card, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: card.title,
+        url: absolute(card.path),
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: absolute('/') },
+      { '@type': 'ListItem', position: 2, name: 'AI Literacy', item: absolute('/resources') },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: questions.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+];
+---
+
+<Layout
+  title={pageTitle}
+  titleOverride="Build Your AI Literacy | Agentic Business Schooled"
+  description={description}
+  image="/images/ai-literacy/nav-social.png"
+  imageWidth={1200}
+  imageHeight={630}
+  imageAlt="Build Your AI Literacy"
+  jsonLd={jsonLd}
+>
+  <article class="container literacy-page">
+    <header class="page-heading">
+      <p class="eyebrow">— AI Literacy</p>
+      <h1>Build Your AI Literacy</h1>
+      <p class="intro">
+        Use AI well, check its work and put agents to work in your business. Practical guides and hands-on builds for people who don't code.
+      </p>
+      <p class="page-count">{guides.length} guides and builds, updated {updated}</p>
+      <a class="cta-button" href="/quick-start">Build your first AI agent →</a>
+    </header>
+
+    <nav class="jump-links" aria-label="Sections on this page">
+      {sections.map((section, index) => (
+        <a href={`#${section.id}`}>
+          <span class="section-number">{String(index + 1).padStart(2, '0')}</span>
+          {section.title}
+        </a>
+      ))}
+    </nav>
+
+    <section class="page-section" aria-labelledby="where-to-start">
+      <h2 id="where-to-start">Not Sure Where to Start?</h2>
+      <ul class="starting-points">
+        {startingPoints.map((point) => (
+          <li>
+            <strong>{point.who}</strong>
+            <span><a href={point.path}>{point.label}</a>, {point.then}<a href={point.nextPath}>{point.next}</a>.</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    {sections.map((section, index) => (
+      <section class="page-section" id={section.id} aria-labelledby={`${section.id}-heading`}>
+        <header class="section-heading">
+          <span class="section-number">{String(index + 1).padStart(2, '0')}</span>
+          <h2 id={`${section.id}-heading`}>{section.title}</h2>
+          <p>{section.intro}</p>
+        </header>
+        <div class:list={['guide-grid', section.cards.length === 1 && 'guide-grid--single']}>
+          {section.cards.map((card) => (
+            <a
+              class:list={[
+                'guide-card',
+                section.id === 'start' && 'guide-card--lead',
+                section.compact && 'guide-card--compact',
+              ]}
+              href={card.path}
+            >
+              <span class="icon-frame">
+                <img
+                  src={`/images/resource-icons/${card.icon}.png`}
+                  alt=""
+                  width="48"
+                  height="48"
+                  loading={index < 2 ? 'eager' : 'lazy'}
+                />
+              </span>
+              <div class="guide-copy">
+                <h3>{card.title}</h3>
+                <p>{card.description}</p>
+                <span class="read-more">Read more <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <section class="page-section page-text" aria-labelledby="how-organized">
+      <h2 id="how-organized">How This Page Is Organized</h2>
+      <p>AI literacy is easier to build in order. First you learn what AI is and where it fails. Then you use it on real work, and you check what comes back. After that you can hand a whole job to an agent, connect several agents into a workflow and decide what it all means for your team or your career. The sections on this page follow that order.</p>
+      <p>You don't have to read everything. If you already use AI every day, skip to Building AI Agents. If a tool has just landed on your desk with an agent inside it, read Workflows Explained first, because that's where you decide which steps stay with a person.</p>
+      <p>The guides explain an idea in plain language. The builds ask you to make something, usually one small agent that does one job. Do at least one build early. You learn more from an agent that gets something wrong than from another article about agents.</p>
+      <h3>Guide or build: how to choose</h3>
+      <p>Start with the work, not the tool. Think of one job you repeat every week, then ask four questions, based on the WHAT framework. What are the steps in the workflow? Which decisions should stay with a human? Which steps could an agent do? Which tools would it need to reach? If you can't answer the first question, start with the guides. If you can answer all four, go straight to a build and give the agent the smallest step first. Keep the final approval for yourself until you've seen it work a few times.</p>
+    </section>
+
+    <section class="page-section" aria-labelledby="questions">
+      <h2 id="questions">Questions</h2>
+      <div class="faq-list">
+        {questions.map((item) => (
+          <details>
+            <summary>{item.question}</summary>
+            <p>{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="page-section closing" aria-labelledby="closing-heading">
+      <h2 id="closing-heading">Read Enough? Build Something.</h2>
+      <p>Start with one small agent and one job you know well.</p>
+      <a class="cta-button" href="/quick-start">Build your first AI agent →</a>
+    </section>
+
+    <PodcastModule />
+  </article>
+</Layout>
+
+<style>
+  .literacy-page {
+    --soft-text: #a9a9bf;
+    padding-top: 3.5rem;
+    padding-bottom: 6rem;
+  }
+
+  .eyebrow {
+    margin-bottom: 0.65rem;
+    color: var(--pink-bright);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin-bottom: 1rem;
+    color: var(--heading);
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+    text-shadow: 0 0 40px rgba(227, 25, 207, 0.2);
+  }
+
+  h2 {
+    color: var(--heading);
+    font-size: clamp(1.35rem, 3vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+  }
+
+  .intro {
+    max-width: 640px;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  .page-count {
+    margin: 0.9rem 0 1.4rem;
+    color: var(--soft-text);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+  }
+
+  .cta-button {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--pink);
+    border-radius: 6px;
+    color: var(--link);
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background 0.2s, box-shadow 0.2s, color 0.2s;
+  }
+
+  .cta-button:hover {
+    background: rgba(227, 25, 207, 0.1);
+    box-shadow: 0 0 14px rgba(227, 25, 207, 0.3);
+    color: #fff;
+  }
+
+  .section-number {
+    color: var(--pink-bright);
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 600;
+  }
+
+  .jump-links {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    margin-top: 2.75rem;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--border);
+  }
+
+  .jump-links a {
+    padding: 0.85rem 1rem;
+    background: var(--bg-card);
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 650;
+    line-height: 1.4;
+    transition: background 0.2s;
+  }
+
+  .jump-links a:hover {
+    background: #1a0b1a;
+  }
+
+  .jump-links .section-number {
+    display: block;
+  }
+
+  .page-section {
+    margin-top: 3.75rem;
+    scroll-margin-top: calc(var(--header-height) + 1.5rem);
+  }
+
+  .starting-points {
+    margin-top: 1rem;
+    border-top: 1px solid var(--border);
+    list-style: none;
+  }
+
+  .starting-points li {
+    display: grid;
+    grid-template-columns: 290px minmax(0, 1fr);
+    gap: 0.15rem 1.25rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.98rem;
+  }
+
+  .starting-points strong {
+    color: var(--heading);
+  }
+
+  .starting-points a {
+    text-decoration: underline;
+    text-decoration-color: rgba(240, 106, 228, 0.45);
+    text-underline-offset: 3px;
+  }
+
+  .section-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.9rem;
+    margin-bottom: 1.35rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-heading p {
+    margin-left: auto;
+    color: var(--soft-text);
+    font-size: 0.92rem;
+  }
+
+  .guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+
+  .guide-grid--single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guide-card {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 1.15rem;
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-card);
+    color: var(--text);
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  }
+
+  .guide-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(227, 25, 207, 0.5);
+    box-shadow: 0 0 28px rgba(227, 25, 207, 0.1);
+    color: var(--text);
+  }
+
+  .guide-card--lead {
+    border-color: var(--pink);
+    background: #150814;
+  }
+
+  .icon-frame {
+    display: grid;
+    width: 64px;
+    height: 64px;
+    place-items: center;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-surface);
+  }
+
+  .icon-frame img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    border-radius: 0;
+    object-fit: contain;
+    image-rendering: pixelated;
+  }
+
+  .guide-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .guide-copy h3 {
+    margin-bottom: 0.35rem;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 750;
+    letter-spacing: -0.02em;
+    line-height: 1.35;
+  }
+
+  .guide-copy p {
+    color: var(--soft-text);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .guide-card--lead h3 {
+    font-size: 1.45rem;
+  }
+
+  .guide-card--lead p {
+    color: var(--text);
+    font-size: 1rem;
+  }
+
+  .read-more {
+    margin-top: auto;
+    padding-top: 0.8rem;
+    color: var(--link);
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .guide-card--compact {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 0.95rem;
+    padding: 1rem 1.1rem;
+  }
+
+  .guide-card--compact .icon-frame {
+    width: 40px;
+    height: 40px;
+  }
+
+  .guide-card--compact .icon-frame img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .guide-card--compact h3 {
+    font-size: 0.98rem;
+  }
+
+  .guide-card--compact .read-more {
+    display: none;
+  }
+
+  .page-text p {
+    max-width: 720px;
+    margin-top: 0.9rem;
+  }
+
+  .page-text h3 {
+    margin-top: 1.75rem;
+    color: var(--heading);
+    font-size: 1.1rem;
+  }
+
+  .faq-list {
+    margin-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .faq-list details {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .faq-list summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.1rem 0.25rem;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+  }
+
+  .faq-list summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-list summary::after {
+    content: '+';
+    color: var(--pink-bright);
+    font: 1.2rem var(--font-mono);
+    line-height: 1.4;
+  }
+
+  .faq-list details[open] > summary::after {
+    content: '−';
+  }
+
+  .faq-list details p {
+    max-width: 720px;
+    padding: 0 0.25rem 1.1rem;
+    line-height: 1.65;
+  }
+
+  .closing {
+    padding: 2rem;
+    border: 1px solid var(--pink);
+    border-radius: var(--radius);
+    background: #150814;
+  }
+
+  .closing p {
+    margin: 0.5rem 0 1.15rem;
+  }
+
+  .literacy-page a:focus-visible,
+  .faq-list summary:focus-visible {
+    outline: 2px solid var(--pink-bright);
+    outline-offset: 3px;
+  }
+
+  .jump-links a:focus-visible {
+    outline-offset: -3px;
+  }
+
+  @media (max-width: 720px) {
+    .guide-grid,
+    .starting-points li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .jump-links {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-heading p {
+      width: 100%;
+      margin-left: 0;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .literacy-page {
+      padding-top: 2.5rem;
+    }
+
+    .guide-card:not(.guide-card--compact) {
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: 0.9rem;
+      padding: 1rem;
+    }
+
+    .guide-card:not(.guide-card--compact) .icon-frame {
+      width: 52px;
+      height: 52px;
+    }
+
+    .guide-card:not(.guide-card--compact) .icon-frame img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+</style>
